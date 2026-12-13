@@ -1,0 +1,51 @@
+{
+  "item": {
+    "id": "com.limelight.lemonade.jam.band.port",
+    "restype": "quick_app",
+    "name": "LimeLight Lemonade Jam · 手环版",
+    "description": "《LimeLight Lemonade Jam》是柚子社制作的乐队题材视觉小说。这是它的非官方手环移植版，可以在手环上阅读剧情，跟随故事里的乐队从排练走到舞台。\n轻点屏幕推进对话，下滑打开阅读菜单。支持自动播放、快进、存档和读档，也能在设置里调节字号和文字显示速度。\n原作由柚子社制作，手环移植由 @hezdaaa 完成，设备适配由 @skdkzzx 完成。",
+    "preview": [
+      "media/preview-01-main-menu.png",
+      "media/preview-02-story.png",
+      "media/preview-03-settings.png",
+      "media/astrobox-preview-copyright.png"
+    ],
+    "icon": "media/astrobox-icon.webp",
+    "cover": "media/astrobox-cover.jpg",
+    "author": [
+      {
+        "name": "skdkzzx",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/LLLJ-release-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/LLLJ10-release-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/LLLJ10-release-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/LLLJ10-release-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/LLLJ10-release-1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
